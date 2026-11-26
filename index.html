@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная — медиастудия «ТиЗВ»</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Медиастудия «ТиЗВ»</h1>
+        <p class="tagline">Телевидение и звуковое вещание — учебный сайт</p>
+    </header>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="audio.html">Аудио</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout">
+
+        <main class="content">
+            <h2>О проекте</h2>
+            <p>
+                Это учебный сайт, созданный в рамках лабораторной работы по дисциплине
+                «Введение в информационные технологии». Он рассказывает о телевидении
+                и звуковом вещании — направлении, которому посвящена наша кафедра.
+            </p>
+
+            <h2>Разделы сайта</h2>
+            <ul class="card-list">
+                <li>
+                    <a href="gallery.html">Галерея</a>
+                    <span>Несколько фотографий из съёмок и монтажа.</span>
+                </li>
+                <li>
+                    <a href="audio.html">Аудио</a>
+                    <span>Звуковой файл с встроенным плеером.</span>
+                </li>
+                <li>
+                    <a href="video.html">Видео</a>
+                    <span>Видеоролик, который можно воспроизвести на странице.</span>
+                </li>
+            </ul>
+
+            <h2>Как устроен сайт</h2>
+            <p>
+                Каждая страница разделена на смысловые области: шапку, панель навигации,
+                содержимое, боковую панель и подвал. Внешний вид задаётся одним файлом
+                <code>css/style.css</code>, подключённым ко всем страницам.
+            </p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Ссылки</h3>
+            <ul>
+                <li><a href="https://mtuci.ru">Сайт МТУСИ</a></li>
+                <li><a href="https://developer.mozilla.org/ru/docs/Web/HTML">Справка по HTML</a></li>
+                <li><a href="https://developer.mozilla.org/ru/docs/Web/CSS">Справка по CSS</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>© <span id="year">2026</span> Козлов Захар, группа БИК2603</p>
+        <p>Факультет «Радио и телевидения», кафедра ТиЗВ</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

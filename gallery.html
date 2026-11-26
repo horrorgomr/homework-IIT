@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Галерея — медиастудия «ТиЗВ»</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Медиастудия «ТиЗВ»</h1>
+        <p class="tagline">Телевидение и звуковое вещание — учебный сайт</p>
+    </header>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="gallery.html" class="active">Галерея</a></li>
+            <li><a href="audio.html">Аудио</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout">
+
+        <main class="content">
+            <h2>Галерея</h2>
+            <p>Несколько кадров, сделанных во время съёмок учебных сюжетов.</p>
+
+            <div class="gallery">
+                <figure>
+                    <img src="img/photo1.jpg" alt="Кадр со съёмок: крупный план цветка">
+                    <figcaption>Рисунок 1. Кадр №1 — крупный план</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/photo2.jpg" alt="Кадр со съёмок: средний план">
+                    <figcaption>Рисунок 2. Кадр №2 — средний план</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/photo3.jpg" alt="Кадр со съёмок: общий план">
+                    <figcaption>Рисунок 3. Кадр №3 — общий план</figcaption>
+                </figure>
+            </div>
+
+            <p><a class="back-link" href="index.html">← Вернуться на главную страницу</a></p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>О фотографиях</h3>
+            <p>
+                Изображения лежат в папке <code>img</code> и вставлены тегом
+                <code>&lt;img&gt;</code> с указанием относительного пути.
+            </p>
+            <p>Размер каждого файла — около 39 КБ.</p>
+        </aside>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>© <span id="year">2026</span> Козлов Захар, группа БИК2603</p>
+        <p>Факультет «Радио и телевидения», кафедра ТиЗВ</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Аудио — медиастудия «ТиЗВ»</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Медиастудия «ТиЗВ»</h1>
+        <p class="tagline">Телевидение и звуковое вещание — учебный сайт</p>
+    </header>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="audio.html" class="active">Аудио</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout">
+
+        <main class="content">
+            <h2>Аудио</h2>
+            <p>
+                Ниже размещён звуковой файл с короткой мелодией. Его можно
+                воспроизвести прямо на странице, не скачивая.
+            </p>
+
+            <div class="player">
+                <audio controls preload="metadata">
+                    <source src="audio/jingle.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает воспроизведение звука.
+                    <a href="audio/jingle.mp3">Скачать файл</a>
+                </audio>
+            </div>
+
+            <p class="note">
+                Файл <code>audio/jingle.mp3</code> записан в формате MPEG‑1 Audio
+                (битрейт 128 кбит/с, стерео). Он подключён тегом
+                <code>&lt;audio&gt;</code> с вложенным <code>&lt;source&gt;</code>.
+            </p>
+
+            <p><a class="back-link" href="index.html">← Вернуться на главную страницу</a></p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Что такое &lt;audio&gt;</h3>
+            <p>
+                Тег создаёт встроенный плеер. Атрибут <code>controls</code> показывает
+                кнопки управления, <code>preload</code> подсказывает браузеру,
+                стоит ли загружать файл заранее.
+            </p>
+        </aside>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>© <span id="year">2026</span> Козлов Захар, группа БИК2603</p>
+        <p>Факультет «Радио и телевидения», кафедра ТиЗВ</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

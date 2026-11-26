@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Видео — медиастудия «ТиЗВ»</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Медиастудия «ТиЗВ»</h1>
+        <p class="tagline">Телевидение и звуковое вещание — учебный сайт</p>
+    </header>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="audio.html">Аудио</a></li>
+            <li><a href="video.html" class="active">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout">
+
+        <main class="content">
+            <h2>Видео</h2>
+            <p>
+                Короткий видеоролик, собранный из кадров галереи под ту же мелодию.
+                Воспроизводится непосредственно на странице.
+            </p>
+
+            <div class="player">
+                <video controls preload="metadata" poster="img/photo1.jpg" width="720">
+                    <source src="video/clip.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает воспроизведение видео.
+                    <a href="video/clip.mp4">Скачать файл</a>
+                </video>
+            </div>
+
+            <p class="note">
+                Файл <code>video/clip.mp4</code> — контейнер MP4, видеопоток H.264
+                и звуковая дорожка AAC. Постер (первый кадр до запуска) взят
+                из <code>img/photo1.jpg</code>.
+            </p>
+
+            <p><a class="back-link" href="index.html">← Вернуться на главную страницу</a></p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Что такое &lt;video&gt;</h3>
+            <p>
+                Атрибут <code>poster</code> задаёт картинку-заглушку, а <code>controls</code>
+                включает панель управления. Внутри тега можно указать несколько
+                источников в разных форматах.
+            </p>
+        </aside>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>© <span id="year">2026</span> Козлов Захар, группа БИК2603</p>
+        <p>Факультет «Радио и телевидения», кафедра ТиЗВ</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

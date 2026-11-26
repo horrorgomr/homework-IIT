@@ -1,0 +1,292 @@
+/* =========================================================
+   Таблица стилей сайта «Медиастудия ТиЗВ»
+   Лабораторная работа №6
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1f2a37;
+    background: #eef1f5 linear-gradient(180deg, #f7f9fc 0%, #e7ecf3 100%);
+}
+
+/* ---------- шапка ---------- */
+.site-header {
+    padding: 34px 24px 26px;
+    text-align: center;
+    color: #ffffff;
+    background: #16324f linear-gradient(135deg, #16324f 0%, #2b5876 100%);
+    border-bottom: 4px solid #d4a017;
+}
+
+.site-header h1 {
+    font-size: 34px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.site-header .tagline {
+    margin-top: 8px;
+    font-size: 15px;
+    font-style: italic;
+    color: #cfe0f0;
+}
+
+/* ---------- панель навигации ---------- */
+.site-nav {
+    background: #0f2438;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+}
+
+.site-nav a {
+    display: block;
+    padding: 14px 26px;
+    color: #cfe0f0;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    border-bottom: 3px solid transparent;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.site-nav a:hover {
+    background: #1c3b57;
+    color: #ffffff;
+}
+
+.site-nav a.active {
+    color: #ffffff;
+    border-bottom-color: #d4a017;
+}
+
+/* ---------- общая раскладка: содержимое + боковая панель ---------- */
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 26px;
+    max-width: 1180px;
+    margin: 28px auto;
+    padding: 0 22px;
+}
+
+/* ---------- содержимое страницы ---------- */
+.content {
+    padding: 30px 32px;
+    background: #ffffff;
+    border: 1px solid #d7dee7;
+    border-top: 4px solid #2b5876;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(22, 50, 79, 0.08);
+}
+
+.content h2 {
+    margin: 0 0 12px;
+    font-size: 23px;
+    color: #16324f;
+}
+
+.content h2 + p,
+.content p {
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.content h2:not(:first-child) {
+    margin-top: 26px;
+}
+
+.content a {
+    color: #1b6ca8;
+    text-decoration: underline;
+}
+
+.content a:hover {
+    color: #d4a017;
+    text-decoration: none;
+}
+
+.content code {
+    padding: 1px 5px;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    color: #7a3d00;
+    background: #fdf3e3;
+    border-radius: 4px;
+}
+
+/* ---------- карточки-ссылки на главной ---------- */
+.card-list {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.card-list li {
+    padding: 14px 18px;
+    background: #f4f7fb;
+    border-left: 4px solid #2b5876;
+    border-radius: 6px;
+}
+
+.card-list a {
+    display: inline-block;
+    margin-bottom: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-list span {
+    display: block;
+    color: #55657a;
+    font-size: 15px;
+}
+
+/* ---------- боковая панель ---------- */
+.sidebar {
+    padding: 22px 22px;
+    align-self: start;
+    background: #fdf3e3;
+    border: 1px solid #e6d3ae;
+    border-radius: 10px;
+}
+
+.sidebar h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #7a3d00;
+}
+
+.sidebar ul {
+    list-style: square inside;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+.sidebar a {
+    color: #1b6ca8;
+}
+
+.sidebar p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+/* ---------- галерея ---------- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.gallery figure {
+    margin: 0;
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    border: 3px solid #d7dee7;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(22, 50, 79, 0.12);
+}
+
+.gallery figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    font-style: italic;
+    color: #55657a;
+}
+
+/* ---------- плееры ---------- */
+.player {
+    margin: 18px 0 20px;
+    padding: 18px;
+    text-align: center;
+    background: #f4f7fb;
+    border: 1px dashed #9fb4c9;
+    border-radius: 10px;
+}
+
+.player audio,
+.player video {
+    max-width: 100%;
+}
+
+.note {
+    padding: 12px 16px;
+    font-size: 15px;
+    background: #f7f9fc;
+    border-left: 4px solid #d4a017;
+    border-radius: 6px;
+}
+
+.content a.back-link {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 8px 16px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #ffffff;
+    background: #2b5876;
+    border-radius: 6px;
+}
+
+.content a.back-link:hover {
+    background: #16324f;
+    color: #ffffff;
+}
+
+/* ---------- подвал ---------- */
+.site-footer {
+    margin-top: 36px;
+    padding: 22px;
+    text-align: center;
+    font-size: 14px;
+    color: #cfe0f0;
+    background: #0f2438;
+    border-top: 4px solid #d4a017;
+}
+
+.site-footer p + p {
+    margin-top: 4px;
+    color: #93a9bd;
+}
+
+/* ---------- адаптация под узкий экран ---------- */
+@media (max-width: 860px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .site-header h1 {
+        font-size: 24px;
+    }
+}
